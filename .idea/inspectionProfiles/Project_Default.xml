@@ -1,0 +1,81 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyCompatibilityInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ourVersions">
+        <value>
+          <list size="9">
+            <item index="0" class="java.lang.String" itemvalue="3.13" />
+            <item index="1" class="java.lang.String" itemvalue="2.7" />
+            <item index="2" class="java.lang.String" itemvalue="3.7" />
+            <item index="3" class="java.lang.String" itemvalue="3.8" />
+            <item index="4" class="java.lang.String" itemvalue="3.9" />
+            <item index="5" class="java.lang.String" itemvalue="3.10" />
+            <item index="6" class="java.lang.String" itemvalue="3.11" />
+            <item index="7" class="java.lang.String" itemvalue="3.12" />
+            <item index="8" class="java.lang.String" itemvalue="3.14" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="psycopg2-binary" />
+          <option value="amqp" />
+          <option value="archicad" />
+          <option value="asgiref" />
+          <option value="billiard" />
+          <option value="celery" />
+          <option value="certifi" />
+          <option value="cffi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="click-didyoumean" />
+          <option value="click-plugins" />
+          <option value="click-repl" />
+          <option value="colorama" />
+          <option value="crispy-bootstrap5" />
+          <option value="cryptography" />
+          <option value="Deprecated" />
+          <option value="distro" />
+          <option value="Django" />
+          <option value="django-allauth" />
+          <option value="django-crispy-forms" />
+          <option value="django-filter" />
+          <option value="et_xmlfile" />
+          <option value="idna" />
+          <option value="kombu" />
+          <option value="netaddr" />
+          <option value="numpy" />
+          <option value="openpyxl" />
+          <option value="package_name" />
+          <option value="packaging" />
+          <option value="pandas" />
+          <option value="pillow" />
+          <option value="prompt_toolkit" />
+          <option value="psycopg2" />
+          <option value="pycparser" />
+          <option value="PyJWT" />
+          <option value="python-dateutil" />
+          <option value="python-dotenv" />
+          <option value="pytz" />
+          <option value="redis" />
+          <option value="requests" />
+          <option value="setuptools" />
+          <option value="six" />
+          <option value="sqlparse" />
+          <option value="stripe" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="urllib3" />
+          <option value="vine" />
+          <option value="wcwidth" />
+          <option value="wheel" />
+          <option value="wrapt" />
+          <option value="yookassa" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
